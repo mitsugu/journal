@@ -1,0 +1,39 @@
+@scope (.google-spreadsheet-container) {
+  /* :scope は .table-container 自身を指します */
+  :scope {
+    width: 100%;
+    overflow-x: auto; /* スマホ対応：横スクロール */
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: sans-serif;
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  th {
+    background-color: #e4e6e8;
+    font-weight: bold;
+    color: #333;
+	text-align:center;
+  }
+
+  tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  #loading-msg {
+    color: #666;
+    font-size: 14px;
+  }
+}
+
